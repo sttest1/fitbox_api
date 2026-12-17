@@ -1068,3 +1068,4 @@ def site_file(name: str):
 for _folder in ("login", "accdashboard", "courses", "icons"):
     if (SITE_DIR / _folder).is_dir():
         app.mount("/" + _folder, StaticFiles(directory=SITE_DIR / _folder), name=_folder)
+      allow_origins=["https://sttest1.github.io"],
